@@ -7,7 +7,7 @@ This project demonstrates end-to-end data engineering workflow: from raw data in
 ---
 
 ## 🚀 Live Demo
-https://sales-analytics-pipeline-complete.streamlit.app/
+https://sales-analytics-pipeline-adsja58njkg.streamlit.app/
 
 ---
 
